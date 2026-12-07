@@ -1,5 +1,5 @@
-# algoritma-baru
-Algoritma kelompok 1
+# Algoritma SubCPMK5
+## Algoritma kelompok 1
 
 |Nama|NIM|
 |----|---|
