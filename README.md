@@ -31,6 +31,6 @@ Binary Search digunakan untuk data yang sudah terurut.
 5. Mengulangi sampai ditemukan atau rentang pencarian kosong 
 
 ## Tabel Perbandingan
-![Screenshot 2026-12-07 18-40-29.png text](ttps://github.com/nabilazahrr/algoritma-baru/blob/bb2aa166f3ac8b86e2abf4578bc358fae0de5fd9/Screenshot%20From%202026-12-07%2018-40-29.png) 
+![Screenshot 2026-12-07 18-40-29.png](ttps://github.com/nabilazahrr/algoritma-baru/blob/bb2aa166f3ac8b86e2abf4578bc358fae0de5fd9/Screenshot%20From%202026-12-07%2018-40-29.png) 
 
 ## Kesimpulan dan Saran
