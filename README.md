@@ -29,3 +29,6 @@ Binary Search digunakan untuk data yang sudah terurut.
 3. Jika sama dengan nilai yang dicari, indeksnya dikembalikan.
 4. Jika elemen tengah lebih kecil, cari di bagian kanan. Jika lebih besar, cari di bagian kiri.
 5. Mengulangi sampai ditemukan atau rentang pencarian kosong 
+
+## Tabel Perbandingan
+![Tabel Perbandingan Linear & Binary](Screenshot 2026-12-07 18-40-29.png)
