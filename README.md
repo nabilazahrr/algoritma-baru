@@ -31,6 +31,10 @@ Binary Search digunakan untuk data yang sudah terurut.
 5. Mengulangi sampai ditemukan atau rentang pencarian kosong 
 
 ## Tabel Perbandingan
+![Tabel Perbandingan](Screenshot%202026-12-07%2018-40-29.png)
+
+
 ![Screenshot 2026-12-07 18-40-29](https://github.com)
 
 ## Kesimpulan dan Saran
+Binary search lebih cepat, tetapi memakai sedikit  lebih banyak memori dan butuh data terurut. linear search lebih sederhama dan hemat memori, tetapi melambat seiring bertambahnya data. Untuk n=100 selisihnya kecil, tapi pada data jutaan, **binary search jauh lebih unggul**. 
